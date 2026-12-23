@@ -1,0 +1,9 @@
+{
+  "name": "PHYSERA — физика в игре",
+  "short_name": "PHYSERA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090e1d",
+  "theme_color": "#090e1d",
+  "description": "Интерактивная подготовка к ЕГЭ по физике"
+}
